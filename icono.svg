@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7E57C2"/><stop offset="0.6" stop-color="#FF8A65"/><stop offset="1" stop-color="#FFCC80"/></linearGradient>
+<radialGradient id="coin" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#FFF176"/><stop offset="1" stop-color="#F4A100"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<circle cx="512" cy="560" r="260" fill="#FFE082" opacity="0.55"/>
+<g fill="none" stroke="#FFC400" stroke-width="22" stroke-linejoin="round">
+<path d="M760 880 L760 200"/><path d="M820 880 L820 200"/>
+<path d="M760 300 L820 380 L760 460 L820 540 L760 620 L820 700 L760 780"/>
+<path d="M150 200 L900 200"/><path d="M150 250 L900 250"/>
+<path d="M200 200 L250 250 L300 200 L350 250 L400 200 L450 250 L500 200 L550 250 L600 200 L650 250 L700 200"/>
+</g>
+<path d="M790 200 L790 110" stroke="#FFC400" stroke-width="22"/>
+<path d="M300 250 L300 420" stroke="#37474F" stroke-width="10"/>
+<g transform="translate(300 520)">
+<circle r="105" fill="#C77800"/><circle r="97" fill="url(#coin)"/><circle r="74" fill="none" stroke="#E08E00" stroke-width="10"/>
+<text x="0" y="44" font-family="Arial Black, Arial" font-weight="900" font-size="128" text-anchor="middle" fill="#B86E00">$</text>
+</g>
+<rect x="80" y="700" width="864" height="324" fill="#5D4037"/>
+<path d="M80 700 L230 610 L230 700 L380 610 L380 700 L530 610 L530 700Z" fill="#8D6E63"/>
+<rect x="590" y="560" width="70" height="140" fill="#6D4C41"/>
+<g fill="#fff" opacity="0.5"><circle cx="625" cy="520" r="34"/><circle cx="665" cy="470" r="44"/><circle cx="720" cy="420" r="30"/></g>
+<rect x="80" y="760" width="864" height="40" fill="#FFC400"/>
+<g fill="#263238"><path d="M80 760 l40 0 -40 40Z"/></g>
+<g><path d="M120 760 h40 l-40 40 h-40Z M200 760 h40 l-40 40 h-40Z M280 760 h40 l-40 40 h-40Z M360 760 h40 l-40 40 h-40Z M440 760 h40 l-40 40 h-40Z M520 760 h40 l-40 40 h-40Z M600 760 h40 l-40 40 h-40Z M680 760 h40 l-40 40 h-40Z M760 760 h40 l-40 40 h-40Z M840 760 h40 l-40 40 h-40Z M920 760 h24 v16 l-24 24 h-40Z" fill="#263238"/></g>
+<rect x="400" y="850" width="224" height="174" rx="14" fill="#90A4AE"/>
+<g stroke="#607D8B" stroke-width="10"><line x1="400" y1="895" x2="624" y2="895"/><line x1="400" y1="940" x2="624" y2="940"/><line x1="400" y1="985" x2="624" y2="985"/></g>
+<rect x="140" y="850" width="160" height="100" rx="12" fill="#80DEEA"/><rect x="724" y="850" width="160" height="100" rx="12" fill="#80DEEA"/>
+</svg>
